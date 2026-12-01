@@ -1,0 +1,46 @@
+# ============================================================
+# Multi-Agent Research System
+# Tools: Tavily + BeautifulSoup | LLM: Mistral | ReAct agents | LCEL (Runnables)
+# Python 3.10+ recommended
+# ============================================================
+
+# ---- LangChain core (LCEL / Runnables: RunnableSequence, RunnableParallel,
+#      RunnableLambda, RunnablePassthrough, prompts, output parsers) ----
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# ---- LLM provider: Mistral (replaces OpenAI) ----
+langchain-mistralai>=0.2.0
+mistralai>=1.0.0
+
+# ---- Agents: ReAct agent + multi-agent orchestration ----
+langgraph>=0.2.0
+
+# ---- Tool 1: Tavily (web search) ----
+langchain-tavily>=0.1.0
+tavily-python>=0.5.0
+
+# ---- Tool 2: BeautifulSoup (web scraping) ----
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+requests>=2.31.0
+httpx>=0.27.0
+
+# ---- Config / environment (MISTRAL_API_KEY, TAVILY_API_KEY) ----
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# ---- Tracing / debugging (optional but useful) ----
+langsmith>=0.1.0
+
+# ---- Logging / pretty output ----
+rich>=13.0.0
+
+# ---- Testing ----
+pytest>=8.0.0
+
+# ---- Optional: expose the project as an API or UI (uncomment what you need) ----
+# fastapi>=0.110.0
+# uvicorn>=0.29.0
+# streamlit>=1.35.0
